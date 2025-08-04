@@ -1,0 +1,6 @@
+[33me690c95[m[33m ([m[1;31morigin/main[m[33m)[m fix: downgrade Clerk to v5 and remove SWR dependency
+[33m50ab1a4[m fix: downgrade swr to v1.x for Clerk compatibility (force legacy peer deps)
+[33md6133a6[m Add deployment guide with step-by-step instructions
+[33m2a92bf7[m Fix build error: Add SWR dependency for Clerk compatibility
+[33ma88347a[m Update README with comprehensive project documentation
+[33mb3d8e0a[m Initial commit: Splitr - Expense splitting application with Next.js and Convex
